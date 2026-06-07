@@ -1,1 +1,10 @@
-
+{
+  "platforms": [
+    {
+      "name": "OrbitCore Boards",
+      "version": "1.3.0",
+      "url": "https://raw.githubusercontent.com/MakeSense-Lab/OrbitCore-Board-Package/main/packages/OrbitCore-1.3.0.zip",
+      "archiveFileName": "OrbitCore-1.3.0.zip"
+    }
+  ]
+}
